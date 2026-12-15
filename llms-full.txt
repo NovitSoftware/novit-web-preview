@@ -53,14 +53,14 @@ Devs que trabajan con IA agéntica y se suman a tu equipo, sin preocuparte por l
 
 ### Ciberseguridad
 
-Tu software protegido al ritmo en que aparecen las amenazas
+Ciberseguridad transversal en todos nuestros servicios
 
-Las vulnerabilidades ya se descubren y se aprovechan a velocidad de máquina, en PHP, Node.js, Java, WordPress y hasta en los agentes que escriben código. Por eso protegemos tus Datos con IA, al mismo ritmo:
+Cada vez aparecen más vulnerabilidades, y los ataques llegan más rápido. Revisamos tus sistemas y los mantenemos protegidos:
 
-- Inventario de dependencias cruzado todos los días con los avisos de cada proveedor y con lo que publican los investigadores.
-- Agentes que priorizan cada vulnerabilidad según la exposición real de tus sistemas.
-- Parches probados en un entorno aparte y desplegados en horas, con revisión humana en cada cambio.
-- Seguridad por diseño en lo que construimos: permisos mínimos, secretos fuera del código y trazabilidad de cada acceso.
+- Diagnóstico de vulnerabilidades en código, dependencias e infraestructura.
+- Revisión de permisos, accesos y manejo de secretos.
+- Actualización de dependencias y parches probados antes de llegar a producción.
+- Trazabilidad de cada acceso y revisión humana en cada cambio.
 
 ## Equipo
 
