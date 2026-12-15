@@ -60,7 +60,8 @@ Cada vez aparecen más vulnerabilidades, y los ataques llegan más rápido. Revi
 - Diagnóstico de vulnerabilidades en código, dependencias e infraestructura.
 - Revisión de permisos, accesos y manejo de secretos.
 - Actualización de dependencias y parches probados antes de llegar a producción.
-- Trazabilidad de cada acceso y revisión humana en cada cambio.
+- Agentes de IA con acceso solo a los datos que necesitan para cada tarea.
+- Registro de cada consulta y cada acción de los agentes, con revisión humana en cada cambio.
 
 ## Equipo
 
