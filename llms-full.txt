@@ -25,29 +25,31 @@ Agentes en producción, sobre: Estrategia, Infraestructura, Gobierno, Seguridad.
 
 ### Desarrollo a medida
 
-Desarrollo Software guiado por IA en todo el ciclo
+Guiado por IA, a una fracción del costo del desarrollo tradicional
 
 - Discovery, Desarrollo, Soporte y Evolución.
 - Desarrollo de Software guiado por IA en cada etapa.
 - Procesos y Criterios de Ingeniería que aseguran calidad y seguridad.
+- Devs certificados en Claude Code.
+- Tokens incluidos.
 
 ### Consultoría IT / CTOaaS
 
-Optimizamos tus procesos de desarrollo y mejoramos la productividad de tu equipo
+Incorporamos IA a tu proceso de desarrollo y reducimos tiempos y costos de delivery
 
-- Implementar métricas de calidad y performance (KPI's)
-- Identificar ineficiencias y reducir costos
-- Gestionar de forma correcta la incorporación de Inteligencia Artificial
+- Gestionar la correcta incorporación de Inteligencia Artificial
+- Reducir tiempos y costos de desarrollo y delivery
 - Implementar mejores prácticas de la ingeniería en software
-- Reducir tiempos de delivery
+- Asesorar en Gobernanza de IA
+- Identificar ineficiencias y reducir costos
 - Automatizar pipelines de desarrollo
-- Contratar y motivar a los mejores recursos y proveedores
+- Implementar métricas de calidad del software y performance de desarrollo (KPI)
 
 ### Staff Augmentation
 
-Capacidad elástica y multidisciplinaria para el equipo que ya tenés
+Reducí costos de desarrollo con Devs certificados en Claude Code, con tokens incluidos
 
-Equipos capacitados y comprometidos, células ágiles y staff augmentation que se adapta a tus procesos. Sin costos por escalar o reducir la demanda y con acceso a equipos multidisciplinarios sin tener que contratar cada especialidad.
+Devs que trabajan con IA agéntica y se suman a tu equipo, en células ágiles que se adaptan a tus procesos. Escalás o reducís la demanda sin costos extra y accedés a equipos multidisciplinarios sin contratar cada especialidad.
 
 ### Ciberseguridad
 
@@ -117,18 +119,18 @@ La inteligencia artificial incrementó la productividad de la industria del soft
 
 Entregables del discovery: Documento de requisitos del sistema, Wireframes y prototipos UX/UI, Documento de diseño de la arquitectura, Propuesta de stack tecnológico, Project plan y Gantt.
 
-### Optimizamos el proceso de desarrollo de tu equipo
+### Incorporamos IA a tu proceso de desarrollo y reducimos tiempos y costos de delivery
 
 Accedé a conocimiento experto y estrategias a medida en el momento en que lo requieras, para incrementar la productividad del equipo y optimizar los procesos con los que trabaja.
 
 Te ayudamos a:
-- Implementar métricas de calidad y performance (KPI)
+- Gestionar la correcta incorporación de Inteligencia Artificial
+- Reducir tiempos y costos de desarrollo y delivery
+- Implementar mejores prácticas de la ingeniería en software
+- Asesorar en Gobernanza de IA
 - Identificar ineficiencias y reducir costos
-- Generar código mantenible
-- Implementar mejores prácticas de la ingeniería de software
-- Reducir tiempos de delivery
 - Automatizar pipelines de desarrollo
-- Contratar y motivar a los mejores recursos y proveedores
+- Implementar métricas de calidad del software y performance de desarrollo (KPI)
 
 1. **Diagnóstico:** Analizamos los procesos de desarrollo de software de tu empresa para encontrar oportunidades de mejora en herramientas, marcos de trabajo y metodologías.
 2. **Definición de KPI:** Definimos y establecemos KPI alineados con tus objetivos de negocio para medir el rendimiento del equipo de desarrollo, el soporte a clientes, el área de QA y los proveedores de tecnología.
