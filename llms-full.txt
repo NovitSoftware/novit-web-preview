@@ -47,9 +47,9 @@ Incorporamos IA a tu proceso de desarrollo y reducimos tiempos y costos de deliv
 
 ### Staff Augmentation
 
-Reducí costos de desarrollo con Devs certificados en Claude Code, con tokens incluidos
+Reducí costos de desarrollo con Devs certificados en Claude Code
 
-Devs que trabajan con IA agéntica y se suman a tu equipo, en células ágiles que se adaptan a tus procesos. Escalás o reducís la demanda sin costos extra y accedés a equipos multidisciplinarios sin contratar cada especialidad.
+Devs que trabajan con IA agéntica y se suman a tu equipo, sin preocuparte por los tokens, en células ágiles que se adaptan a tus procesos. Escalás o reducís la demanda sin costos extra y accedés a equipos multidisciplinarios sin contratar cada especialidad.
 
 ### Ciberseguridad
 
